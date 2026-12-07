@@ -1,0 +1,27 @@
+{
+  "original": "scania_r1912_rhenus_planenauflieger_v42_innenhoehe_300cm_ktx2_sim.glb",
+  "bytes": 91098976,
+  "sha256": "34ee1b806d35ff8abfd285f88735c3ba7d553bd5fd7cc977edbf9188a83df919",
+  "parts": [
+    {
+      "file": "models/vehicles/scania_r1912_rhenus_planenauflieger_v42_innenhoehe_300cm_ktx2_sim.glb.part01",
+      "bytes": 25165824,
+      "sha256": "7f85ce6f47a73c36b24dc2df42a87800d38cfc74fdb9ca4947648b19d0fbff88"
+    },
+    {
+      "file": "models/vehicles/scania_r1912_rhenus_planenauflieger_v42_innenhoehe_300cm_ktx2_sim.glb.part02",
+      "bytes": 25165824,
+      "sha256": "939878f774c2ecb1513c9344e63cff1d2fc306687fe6cd130b2a47250d5dfd29"
+    },
+    {
+      "file": "models/vehicles/scania_r1912_rhenus_planenauflieger_v42_innenhoehe_300cm_ktx2_sim.glb.part03",
+      "bytes": 25165824,
+      "sha256": "ca71486bb9c1994b69a5abe5c8427229b9610a33e34776e6502c5479d043f17e"
+    },
+    {
+      "file": "models/vehicles/scania_r1912_rhenus_planenauflieger_v42_innenhoehe_300cm_ktx2_sim.glb.part04",
+      "bytes": 15601504,
+      "sha256": "c38783f811aec56c1d1f11145be5f618d1ab53bd52aedff4f0e7865ac9b5709c"
+    }
+  ]
+}

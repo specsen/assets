@@ -1,0 +1,2 @@
+Upload ausschließlich die vier .part-Dateien in das bestehende GitHub-Verzeichnis models/vehicles/ (Branch main). Namen unverändert lassen. Das Spiel fügt sie im Browser bytegenau zusammen. Die bisherige V41-Datei kann für ältere Widgets erhalten bleiben. Erst Assets veröffentlichen, dann Zoho ZIP V35.015 hochladen.
+Original GLB SHA-256: 34ee1b806d35ff8abfd285f88735c3ba7d553bd5fd7cc977edbf9188a83df919
